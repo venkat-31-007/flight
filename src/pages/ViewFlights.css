@@ -1,0 +1,100 @@
+/*===== Page background =====
+.view-flights-container {
+  background-image: url("https://images.unsplash.com/photo-1533473359331-0135ef1b58bf?auto=format&fit=crop&w=1600&q=80");
+  background-size: cover;
+  background-position: center;
+  min-height: 100vh;
+  padding: 3rem 2rem;
+  position: relative;
+  color: #222;
+}
+ 
+
+.view-flights-container .overlay {
+  background-color: rgba(255, 255, 255, 0.9);
+  border-radius: 15px;
+  padding: 2rem;
+  max-width: 1200px;
+  margin: 0 auto;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1);
+}
+ 
+
+.page-title {
+  text-align: center;
+  font-weight: 700;
+  color: #0d6efd;
+  margin-bottom: 2rem;
+  letter-spacing: 0.5px;
+}
+ 
+
+.table-container {
+  overflow-x: auto;
+}
+ 
+.table {
+  background-color: #fff;
+  border-radius: 10px;
+  overflow: hidden;
+  box-shadow: 0 3px 12px rgba(0, 0, 0, 0.1);
+}
+ 
+.table thead {
+  background: linear-gradient(90deg, #007bff, #00b4d8);
+  color: #fff;
+  font-weight: 600;
+}
+ 
+.table th,
+.table td {
+  padding: 0.9rem 1rem;
+  vertical-align: middle;
+}
+ 
+.table tbody tr:hover {
+  background-color: rgba(0, 123, 255, 0.08);
+  transition: all 0.2s ease;
+}
+ 
+
+.loading {
+  text-align: center;
+  margin-top: 50px;
+  color: #333;
+}
+ 
+
+@media (max-width: 768px) {
+  .view-flights-container {
+    padding: 1rem;
+  }
+ 
+  .overlay {
+    padding: 1rem;
+  }
+ 
+  .table th,
+  .table td {
+    font-size: 0.85rem;
+  }
+ 
+  .page-title {
+    font-size: 1.4rem;
+  }
+}
+  */
+  .flight-card {
+  border-radius: 10px;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+ 
+.flight-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+}
+ 
+.btn-primary {
+  border-radius: 25px;
+}
+ 

@@ -1,0 +1,30 @@
+.manage-inquiries-container {
+  background-color: #f8f9fa;
+  min-height: 90vh;
+}
+ 
+.table-responsive {
+  overflow-x: auto;
+}
+.table th, .table td {
+  vertical-align: middle;
+}
+ 
+.inquiry-details p {
+  font-size: 1rem;
+  margin-bottom: 0.5rem;
+}
+ 
+.inquiry-details h6 {
+  margin-top: 15px;
+  font-weight: 600;
+}
+ 
+.table-sm th, .table-sm td {
+  padding: 0.5rem;
+}
+ 
+select.form-select {
+  border-radius: 5px;
+}
+ 

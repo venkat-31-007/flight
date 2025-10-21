@@ -1,0 +1,90 @@
+/* src/pages/UserDashboard.css */
+.user-hero {
+  margin-top: 70px;
+  background-image: url("https://images.unsplash.com/photo-1502920917128-1aa500764b32?q=80&w=1770&auto=format&fit=crop");
+  background-size: cover;
+  background-position: center;
+  min-height: 380px;
+  position: relative;
+  color: #fff;
+}
+ 
+.hero-overlay {
+  background: rgba(0, 0, 0, 0.45);
+  min-height: 380px;
+  display: flex;
+  align-items: center;
+}
+ 
+.hero-title {
+  font-size: 2rem;
+  font-weight: 700;
+  color: #fff;
+}
+ 
+.hero-sub {
+  color: #f0f4f8;
+  opacity: 0.9;
+  margin-bottom: 10px;
+}
+ 
+.search-bar {
+  border-radius: 12px;
+  background: #fff;
+  padding: 1.25rem;
+  max-width: 100%;
+}
+ 
+.search-bar input,
+.search-bar select {
+  height: 40px;
+  border-radius: 6px;
+}
+ 
+/* Radio styling: circular */
+.search-bar .form-check-input[type="radio"] {
+  width: 18px;
+  height: 18px;
+  border-radius: 50%;
+  border: 2px solid #007bff;
+  background-color: #fff;
+  transition: all 0.2s ease;
+  cursor: pointer;
+}
+ 
+.search-bar .form-check-input[type="radio"]:checked {
+  background-color: #007bff;
+  border-color: #007bff;
+  box-shadow: 0 0 6px rgba(0, 123, 255, 0.25);
+}
+ 
+.search-bar .form-check {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+ 
+.search-bar .form-check-label {
+  font-weight: 500;
+  color: #222;
+  margin-top: 2px;
+}
+ 
+/* Buttons */
+.btn-primary {
+  background: linear-gradient(90deg, #007bff, #339cff);
+  border: none;
+  font-weight: 500;
+  transition: all 0.25s ease;
+}
+ 
+.btn-primary:hover { transform: translateY(-1px); }
+ 
+.table > :not(caption) > * > * { vertical-align: middle; }
+ 
+@media (max-width: 992px) {
+  .search-bar { padding: 1rem !important; }
+  .hero-title { font-size: 1.6rem; }
+  .hero-sub { font-size: 0.95rem; }
+}
+ 

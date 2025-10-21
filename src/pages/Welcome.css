@@ -1,0 +1,43 @@
+.welcome-page {
+  background-image: url("https://calaero.edu/wp-content/uploads/2023/08/iStock-1332501286-scaled.jpg");
+  background-size: cover;
+  background-position: center;
+  height: 100vh;
+  position: relative;
+}
+ 
+.welcome-page::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background-color: rgba(0, 0, 0, 0.55);
+  z-index: 0;
+}
+ 
+.welcome-page > * {
+  position: relative;
+  z-index: 1;
+}
+ 
+.navbar {
+  background: transparent !important;
+}
+ 
+.btn-primary {
+  background-color: #007bff;
+  border: none;
+  transition: 0.3s;
+}
+ 
+.btn-primary:hover {
+  background-color: #0056b3;
+}
+ 
+.btn-outline-light:hover {
+  background-color: white;
+  color: #007bff !important;
+}
+ .welcome-page > * {
+  user-select: none;
+  cursor: default;
+}
